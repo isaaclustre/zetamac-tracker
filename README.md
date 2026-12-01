@@ -56,13 +56,9 @@ Exported data is kept out of version control (see `.gitignore`) and is saved loc
 ## Roadmap
 
 - [x] Chrome extension to log runs and equations
-- [ ] Keep collecting data until I reach a goal score (e.g. 120)
+- [ ] Keep collecting data until I reach a score of 120
 - [ ] Analyze my own data: score progression over time, solve time by operation and operand size, and which problems slow me down
 
 ## Privacy
 
 All data stays in your browser and on your own machine. The extension makes no network requests of its own.
-
-## License
-
-No license has been chosen yet. Until one is added, all rights are reserved by default. [MIT](https://choosealicense.com/licenses/mit/) is a common choice for small personal projects.
