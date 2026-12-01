@@ -2,7 +2,9 @@
 
 A Chrome extension that logs your scores on [Zetamac's arithmetic game](https://arithmetic.zetamac.com) and records per-run and per-equation data for later analysis.
 
-![Extension preview](assets/preview.png) 
+<p align="center">
+  <img src="docs/popup.png" alt="Zetamac Tracker popup" width="350">
+</p>
 
 ## Features
 
