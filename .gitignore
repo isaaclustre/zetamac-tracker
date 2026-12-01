@@ -1,0 +1,27 @@
+# Exported data for the analysis phase
+eqn_stats/
+run_stats/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Editors / IDEs
+.vscode/
+.idea/
+*.swp
+*~
+
+# Node (in case you add a build step or tooling later)
+node_modules/
+npm-debug.log*
+
+# Packaged extension builds
+*.zip
+*.crx
+*.pem
+
+# Environment / secrets
+.env

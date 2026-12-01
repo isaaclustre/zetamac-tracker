@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Zetamac Score & Equation Tracker",
+  "version": "0.1.0",
+  "permissions": ["storage"],
+  "host_permissions": ["https://arithmetic.zetamac.com/*"],
+  "content_scripts": [
+    {
+      "matches": ["https://arithmetic.zetamac.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
